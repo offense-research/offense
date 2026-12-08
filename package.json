@@ -40,7 +40,7 @@
     "esbuild": "^0.25.12",
     "pdfjs-dist": "6.4.299",
     "vite": "^6.4.5",
-    "wrangler": "^4.151.3"
+    "wrangler": "^4.171.1"
   },
   "overrides": {
     "bugpatrol": {
